@@ -21,3 +21,10 @@
 # pallindrom("dhiraj")
 
 #------------------------------------------------------------------
+function calculateTotal(price, taxRate) {
+  const tax = price * taxRate;
+  return price + tax;
+}
+
+const total = calculateTotal(100, 0.18);
+console.log(total); // 118

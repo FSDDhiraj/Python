@@ -7,4 +7,10 @@ import random
 #     print(a)
 #     a += 1
 
-num = random.randint(1,42)
+# let count = 1;
+
+# while (count <= 5) {
+#   console.log("Count is:", count);
+#   count++; // Crucial: moves count toward the exit condition
+# }
+# // Output: 1, 2, 3, 4, 5

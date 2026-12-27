@@ -38,7 +38,7 @@
 #Questions on For Loop
 #accept an integer and print hello world n times
 
-n = int(input("please tell the number: "))
+# n = int(input("please tell the number: "))
 # for i in range(n):
 #     print("hello world")
 
@@ -70,10 +70,10 @@ n = int(input("please tell the number: "))
 #Check whether the number is prime or not
 #This number have just 2 factors 1 & itself
 count =0
-for i in range(1,n+1):
-    if n%i == 0:
-        count = count + 1
-if count == 2:
-    print("Prime")
-else:
-    print("Not Prime")
+# for i in range(1,n+1):
+#     if n%i == 0:
+#         count = count + 1
+# if count == 2:
+#     print("Prime")
+# else:
+#     print("Not Prime")

@@ -8,4 +8,3 @@ import random
 #     a += 1
 
 num = random.randint(1,42)
-p

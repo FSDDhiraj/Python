@@ -13,4 +13,4 @@ import random
 #   console.log("Count is:", count);
 #   count++; // Crucial: moves count toward the exit condition
 # }
-# // Output: 1, 2, 3, 4, 5
+# // Output: 1, 2, 3, 4, 

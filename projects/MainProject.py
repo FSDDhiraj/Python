@@ -11,12 +11,8 @@ from functools import reduce  # WHY: Imports 'reduce' to combine a list into a s
 # LINKAGE: These are the basic building blocks used inside every single function later.
 # ==============================================================================
 def module_1_basics():  # WHAT: Defines a reusable block of code for Module 1.
-    print(
-        "\n" + "=" * 50
-    )  # WHAT: Prints a newline and repeats '=' 50 times as a visual divider.
-    print(
-        "📘 MODULE 1: VARIABLES, DATA TYPES & STRINGS"
-    )  # WHAT: Displays the module title.
+    print( "\n" + "=" * 50)  # WHAT: Prints a newline and repeats '=' 50 times as a visual divider.
+    print("📘 MODULE 1: VARIABLES, DATA TYPES & STRINGS" )  # WHAT: Displays the module title.
     print("=" * 50)  # WHAT: Prints the bottom divider line.
 
     # --- 1. Variables & Data Types ---
@@ -211,6 +207,6 @@ def module_5_files_and_exceptions():  # WHAT: Defines Module 5 function.
         denominator = 0  # WHAT: Sets denominator to 0 (which normally crashes Python).
         result = numerator / denominator  # WHAT: Triggers a ZeroDivisionError.
     except (
-        ZeroDivisionError
-    ) as e:  # WHAT: Catches the specific crash and stores error info in 'e'.
-        print(
+        ZeroDivisionError)
+    # ) as e:  # WHAT: Catches the specific crash and stores error info in 'e'.
+    #     print(

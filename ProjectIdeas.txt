@@ -1,0 +1,6 @@
+L0 : Ship a No-AI REST Service   : Foundations
+L2  : streaming tool-using assistant : Foundations
+L3 : Optimize a Real Prompt : Foundations
+L4 : Build a Hybrid Search Engine : Retrieval
+L4 : Deploy an Advanced RAG Application : Retrieval
+L5 : Build a Production-Style Agent : Agentic
